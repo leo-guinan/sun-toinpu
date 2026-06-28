@@ -1,0 +1,382 @@
+{
+  "id": "sun-toinpu",
+  "repo_url": "",
+  "viewer_url": "",
+  "manifest_url": "",
+  "museum_copy": {
+    "title": "@toinpu Solar Museum",
+    "subtitle": "Community Archive proof-of-search map.",
+    "warning": "Archive terrain, not reputation. Raw coverage ends where the archive/upload/API ends."
+  },
+  "sun": {
+    "id": "sun_0d13d3f2fa42",
+    "display_name": "toinpu",
+    "user_id": "@toinpu",
+    "description": "Community Archive-derived proof-of-search sun for @toinpu.",
+    "document_count": 2205,
+    "word_count": 23989,
+    "active_days": 788,
+    "emissions": [
+      "Que",
+      "Sarah2009__",
+      "Time",
+      "Made",
+      "Sarahwww0",
+      "Now"
+    ],
+    "generated_at": "2026-06-28T13:39:54.539515+00:00",
+    "color": "#f59e0b",
+    "mass": 10.085
+  },
+  "planets": [
+    {
+      "id": "planet_3982a386ea0b",
+      "name": "Que",
+      "summary": "Archive cluster around que: 1986 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "que",
+        "kuberdenis",
+        "eat5g",
+        "here",
+        "think"
+      ],
+      "artifacts": [
+        {
+          "id": "art_e8e9bb19b256",
+          "title": "Que receipt from 2025-02-10",
+          "excerpt": "@levelsio courses exploit the same part of our brain supplements do.\n\neveryone wants to take supplements but no one wants to do the actual working out.",
+          "source_document_id": "1888749644592648622",
+          "timestamp": "2025-02-10T00:39:41+00:00",
+          "url": "https://x.com/toinpu/status/1888749644592648622",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: que, kuberdenis, eat5g, here."
+        },
+        {
+          "id": "art_be82440bdb17",
+          "title": "Que receipt from 2019-04-23",
+          "excerpt": "@Wikipedia im waiting for it https://t.co/5IAIYrUxjE",
+          "source_document_id": "1120740365093494787",
+          "timestamp": "2019-04-23T17:25:00+00:00",
+          "url": "https://x.com/toinpu/status/1120740365093494787",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: que, kuberdenis, eat5g, here."
+        },
+        {
+          "id": "art_e6ddc6f6d4a9",
+          "title": "Que receipt from 2021-11-05",
+          "excerpt": "https://t.co/sVZRuHrVuC",
+          "source_document_id": "1456468964503085058",
+          "timestamp": "2021-11-05T03:50:35+00:00",
+          "url": "https://x.com/toinpu/status/1456468964503085058",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: que, kuberdenis, eat5g, here."
+        },
+        {
+          "id": "art_b29b2da3295b",
+          "title": "Que receipt from 2024-12-24",
+          "excerpt": "@levelsio The optimal way of sitting for thousands of years has had one simple principle of “keeping the knees below the hips”. Something about the last century has changed that, so everyone has back pain nowadays because of it.",
+          "source_document_id": "1871622273284882835",
+          "timestamp": "2024-12-24T18:21:37+00:00",
+          "url": "https://x.com/toinpu/status/1871622273284882835",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: que, kuberdenis, eat5g, here."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_e9d314dc516f",
+      "proof_score": 1,
+      "mass": 29.782,
+      "color": "#14b8a6",
+      "cluster_id": 0
+    },
+    {
+      "id": "planet_9c993d0cddc7",
+      "name": "Sarah2009__",
+      "summary": "Archive cluster around sarah2009__: 58 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "sarah2009__",
+        "tem",
+        "bem",
+        "brilhar",
+        "muito"
+      ],
+      "artifacts": [
+        {
+          "id": "art_9bf1ca01e3c4",
+          "title": "Sarah2009__ receipt from 2023-01-29",
+          "excerpt": "@sarah2009__ não tem pra ninguém, sao 32 meu bem\nmeus dentes a brilhar\na brilhar, a brilhar",
+          "source_document_id": "1619654188312694784",
+          "timestamp": "2023-01-29T11:10:24+00:00",
+          "url": "https://x.com/toinpu/status/1619654188312694784",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarah2009__, tem, bem, brilhar."
+        },
+        {
+          "id": "art_a6f965578418",
+          "title": "Sarah2009__ receipt from 2023-06-15",
+          "excerpt": "@j_jusan @gorpoi @sarah2009__ investigando se cachorros tem umbigo",
+          "source_document_id": "1669429680548597768",
+          "timestamp": "2023-06-15T19:40:27+00:00",
+          "url": "https://x.com/toinpu/status/1669429680548597768",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarah2009__, tem, bem, brilhar."
+        },
+        {
+          "id": "art_8485c1f865e3",
+          "title": "Sarah2009__ receipt from 2023-03-20",
+          "excerpt": "amo muito a @sarah2009__ https://t.co/HfIg6RC75x",
+          "source_document_id": "1637779681641476101",
+          "timestamp": "2023-03-20T11:34:39+00:00",
+          "url": "https://x.com/toinpu/status/1637779681641476101",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarah2009__, tem, bem, brilhar."
+        },
+        {
+          "id": "art_acc8236a64e3",
+          "title": "Sarah2009__ receipt from 2023-06-15",
+          "excerpt": "@sarah2009__ tem os mesmos olhinhos lindos",
+          "source_document_id": "1669350177277358081",
+          "timestamp": "2023-06-15T14:24:31+00:00",
+          "url": "https://x.com/toinpu/status/1669350177277358081",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarah2009__, tem, bem, brilhar."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_35dc99aa20f9",
+      "proof_score": 0.758,
+      "mass": 17.642,
+      "color": "#f59e0b",
+      "cluster_id": 1
+    },
+    {
+      "id": "planet_d4c921815ff2",
+      "name": "Time",
+      "summary": "Archive cluster around time: 49 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "time",
+        "every",
+        "most",
+        "way",
+        "mtonio"
+      ],
+      "artifacts": [
+        {
+          "id": "art_fd5d95b50bf3",
+          "title": "Time receipt from 2025-02-10",
+          "excerpt": "@levelsio been using fastmail + namecheap for infinite email aliases for ~2 years now\n\ncontact@mtonio.com\nanthropic@mtonio.com\nopenai@mtonio.com\ntwitter@mtonio.com\nneopets@mtonio.com\n\nthose are all me.\n\nthis way my email:pass wont get leaked + I have the greatest spam filter of ALL time",
+          "source_document_id": "1889019187160330547",
+          "timestamp": "2025-02-10T18:30:45+00:00",
+          "url": "https://x.com/toinpu/status/1889019187160330547",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, most, way."
+        },
+        {
+          "id": "art_cc0afeee1927",
+          "title": "Time receipt from 2024-10-30",
+          "excerpt": "@qorprate the most comfy thing in journaling for me is when I'm reviewing what I wrote down to remember later, and see that most stuff wasn't really as urgent as it felt at the time, or even criticisms about myself didn't need to be that negative",
+          "source_document_id": "1851597557119549821",
+          "timestamp": "2024-10-30T12:10:33+00:00",
+          "url": "https://x.com/toinpu/status/1851597557119549821",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, most, way."
+        },
+        {
+          "id": "art_70921c6d7a33",
+          "title": "Time receipt from 2020-12-16",
+          "excerpt": "Just to be clear i mean exactly this:\n\n\"Pwease evewyone take cawe of yousewves in dis dawk sad time we awe going twough :,d\"\n\nEverytime i hear that it pisses me off a tiny little bit.",
+          "source_document_id": "1339219537724641281",
+          "timestamp": "2020-12-16T14:43:13+00:00",
+          "url": "https://x.com/toinpu/status/1339219537724641281",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, most, way."
+        },
+        {
+          "id": "art_76879d12e66b",
+          "title": "Time receipt from 2020-04-02",
+          "excerpt": "Time to pursue my dreams.\nJust let me get one thing straight.\nFor me to make it as an indie game developer I need to sit at a basement eating cup noodles for one year straight?",
+          "source_document_id": "1245770354808717312",
+          "timestamp": "2020-04-02T17:49:32+00:00",
+          "url": "https://x.com/toinpu/status/1245770354808717312",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: time, every, most, way."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_7235bbc4b602",
+      "proof_score": 0.741,
+      "mass": 21.903,
+      "color": "#8b5cf6",
+      "cluster_id": 2
+    },
+    {
+      "id": "planet_afc8e89123b0",
+      "name": "Made",
+      "summary": "Archive cluster around made: 40 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "made",
+        "here",
+        "thing",
+        "discordapp",
+        "ever"
+      ],
+      "artifacts": [
+        {
+          "id": "art_fa77dfd9bcf3",
+          "title": "Made receipt from 2019-02-01",
+          "excerpt": "I made a minesweeper with @discordapp new \nspoiler thing. https://t.co/usBzVKfKFu",
+          "source_document_id": "1091405229587943425",
+          "timestamp": "2019-02-01T18:37:38+00:00",
+          "url": "https://x.com/toinpu/status/1091405229587943425",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: made, here, thing, discordapp."
+        },
+        {
+          "id": "art_b99dd92ee0b9",
+          "title": "Made receipt from 2019-02-01",
+          "excerpt": "I just made a python bot that erases half the contents of a folder. Nickname it after my boy purple Vin Diesel. https://t.co/QQV3dTvMF7",
+          "source_document_id": "1091369871936507904",
+          "timestamp": "2019-02-01T16:17:08+00:00",
+          "url": "https://x.com/toinpu/status/1091369871936507904",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: made, here, thing, discordapp."
+        },
+        {
+          "id": "art_ae7f01f9eeaf",
+          "title": "Made receipt from 2020-04-23",
+          "excerpt": "also this monkey I made. https://t.co/H7la4Cb0yn",
+          "source_document_id": "1253431197025234945",
+          "timestamp": "2020-04-23T21:10:59+00:00",
+          "url": "https://x.com/toinpu/status/1253431197025234945",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: made, here, thing, discordapp."
+        },
+        {
+          "id": "art_3c1309fa12e9",
+          "title": "Made receipt from 2024-12-01",
+          "excerpt": "absolutely true. Probably one of the best decisions I've made in my life: https://t.co/64BKNmIdDc https://t.co/EK7xZhvpGx",
+          "source_document_id": "1863220138142511304",
+          "timestamp": "2024-12-01T13:54:32+00:00",
+          "url": "https://x.com/toinpu/status/1863220138142511304",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: made, here, thing, discordapp."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_6fa2effdf7b4",
+      "proof_score": 0.721,
+      "mass": 20.02,
+      "color": "#06b6d4",
+      "cluster_id": 3
+    },
+    {
+      "id": "planet_587bee57205e",
+      "name": "Sarahwww0",
+      "summary": "Archive cluster around sarahwww0: 36 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "sarahwww0",
+        "eat5g",
+        "como",
+        "face_with_raised_eyebrow",
+        "sim"
+      ],
+      "artifacts": [
+        {
+          "id": "art_f601fed7b88c",
+          "title": "Sarahwww0 receipt from 2023-12-01",
+          "excerpt": "@0sarahwww0 39 confia em mim vou carregar https://t.co/kCNKR5eUeh",
+          "source_document_id": "1730574291983331489",
+          "timestamp": "2023-12-01T13:07:18+00:00",
+          "url": "https://x.com/toinpu/status/1730574291983331489",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarahwww0, eat5g, como, face_with_raised_eyebrow."
+        },
+        {
+          "id": "art_5738ea4d52b4",
+          "title": "Sarahwww0 receipt from 2023-10-17",
+          "excerpt": "@0sarahwww0 @eat5G lindo como ele brilha",
+          "source_document_id": "1714275945979494535",
+          "timestamp": "2023-10-17T13:43:29+00:00",
+          "url": "https://x.com/toinpu/status/1714275945979494535",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarahwww0, eat5g, como, face_with_raised_eyebrow."
+        },
+        {
+          "id": "art_b75e63bff36c",
+          "title": "Sarahwww0 receipt from 2023-10-26",
+          "excerpt": "@0sarahwww0 gostei da luva, lindas unhas",
+          "source_document_id": "1717335402955026605",
+          "timestamp": "2023-10-26T00:20:41+00:00",
+          "url": "https://x.com/toinpu/status/1717335402955026605",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarahwww0, eat5g, como, face_with_raised_eyebrow."
+        },
+        {
+          "id": "art_d6dde5e67033",
+          "title": "Sarahwww0 receipt from 2023-10-26",
+          "excerpt": "@0sarahwww0 eu te amo muito",
+          "source_document_id": "1717335548682014901",
+          "timestamp": "2023-10-26T00:21:16+00:00",
+          "url": "https://x.com/toinpu/status/1717335548682014901",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: sarahwww0, eat5g, como, face_with_raised_eyebrow."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_c2009b787537",
+      "proof_score": 0.711,
+      "mass": 16.262,
+      "color": "#f43f5e",
+      "cluster_id": 4
+    },
+    {
+      "id": "planet_0406b8debafe",
+      "name": "Now",
+      "summary": "Archive cluster around now: 36 posts; 4 quote-backed receipts pinned.",
+      "top_terms": [
+        "now",
+        "right",
+        "weed",
+        "cool",
+        "those"
+      ],
+      "artifacts": [
+        {
+          "id": "art_7e55652ac0b8",
+          "title": "Now receipt from 2021-12-12",
+          "excerpt": "BIG MINECRAFT UPDATE\nAnything that generates chat logs can now execute shell code.\nthis allows for such cool features like:\n- finally a bridge between redstone and your computer programs.\n- download or run any application from the web just by logging into a minecraft server :DDD https://t.co/m6GJll2k95",
+          "source_document_id": "1470072629625303047",
+          "timestamp": "2021-12-12T16:46:42+00:00",
+          "url": "https://x.com/toinpu/status/1470072629625303047",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: now, right, weed, cool."
+        },
+        {
+          "id": "art_e793da2d2c8c",
+          "title": "Now receipt from 2021-09-19",
+          "excerpt": "ok Pixar you can hire me now https://t.co/BzPdUadltD",
+          "source_document_id": "1439629407983915008",
+          "timestamp": "2021-09-19T16:36:12+00:00",
+          "url": "https://x.com/toinpu/status/1439629407983915008",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: now, right, weed, cool."
+        },
+        {
+          "id": "art_ea2f69709a3d",
+          "title": "Now receipt from 2019-04-18",
+          "excerpt": "Brazilian president and 𝒜𝓇𝓃𝑜𝓁𝒹 𝒮𝒸𝒽𝓌𝒶𝓇𝓏𝑒𝓃𝑒𝑔𝑔𝑒𝓇 are bros now. https://t.co/pI4ApD1Q74",
+          "source_document_id": "1118872345983225858",
+          "timestamp": "2019-04-18T13:42:09+00:00",
+          "url": "https://x.com/toinpu/status/1118872345983225858",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: now, right, weed, cool."
+        },
+        {
+          "id": "art_75d2c2b871d6",
+          "title": "Now receipt from 2020-06-01",
+          "excerpt": "U.S. having the world's biggest game of cops n robbers right now.",
+          "source_document_id": "1267469306092310529",
+          "timestamp": "2020-06-01T14:53:25+00:00",
+          "url": "https://x.com/toinpu/status/1267469306092310529",
+          "proof_of_search": "Community Archive row → normalized post → topic planet. Terms: now, right, weed, cool."
+        }
+      ],
+      "artifact_count": 4,
+      "receipt_id": "rcpt_2580a831fede",
+      "proof_score": 0.711,
+      "mass": 19.458,
+      "color": "#84cc16",
+      "cluster_id": 5
+    }
+  ],
+  "provenance": {
+    "builder": "community-solar-systems-factory",
+    "source": "Community Archive raw archive + Supabase incremental dumps",
+    "archive_file": "data/archive.json",
+    "archive_posts": "data/archive_posts.jsonl",
+    "updates_dir": "data/updates",
+    "merged_posts": "data/merged_posts.jsonl",
+    "trust_os_mapping": {
+      "sun": "account corpus gravity center",
+      "planet": "visitable topic cluster",
+      "artifact": "dated quote-backed archive receipt"
+    }
+  }
+}
